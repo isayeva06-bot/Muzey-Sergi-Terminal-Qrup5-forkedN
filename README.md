@@ -1,3 +1,3 @@
 Nizami Gencevi haqqinda melumatlar yerlesdirilib
 
-Qarpiz haqqinda melumat
+Qarpiz haqqinda melumatı yrleşdirdiniz?
