@@ -1,2 +1,1 @@
-# Muzey-Sergi-Terminal-Qrup5-
-Qrup 5in tasklari
+Nizami Gencevi haqqinda melumatlar yerlesdirilib
