@@ -5,3 +5,4 @@ Qrup 5in tasklari
 Nizami Gencevi haqqinda melumatlar yerlesdirilib
 
 Qarpiz haqqinda melumat
+pictrurew
